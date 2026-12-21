@@ -1,5 +1,7 @@
 # CleanPayload API examples
 
+> **One key for all 15 APIs:** the [Direct All-Access API](https://cleanpayload.com/direct-api) gives you a single key for every CleanPayload API on `https://api.cleanpayload.com`, starting at **$5 one-time**. Using Cursor, Claude, or another AI agent? The [CleanPayload MCP Server](https://github.com/CleanPayload/mcp-server) exposes all 15 APIs as MCP tools with that same key.
+
 Small, dependency-free examples for calling [CleanPayload](https://cleanpayload.com) APIs through RapidAPI. Each script uses only the standard library (Python 3) or the built-in `fetch` (Node.js 18+).
 
 ## Quickstart
@@ -109,6 +111,8 @@ Errors come back as JSON with an `error` code and a `detail` message, for exampl
 
 - Website: [cleanpayload.com](https://cleanpayload.com)
 - Live API status: [cleanpayload.com/status](https://cleanpayload.com/status)
+- Direct All-Access API (one key for all 15 APIs): [cleanpayload.com/direct-api](https://cleanpayload.com/direct-api)
+- MCP server for AI agents: [CleanPayload/mcp-server](https://github.com/CleanPayload/mcp-server)
 - Postman collection: [CleanPayload Developer APIs](https://www.postman.com/cleanpayload/cleanpayload-developer-apis)
 - Apify Actors for bulk runs: [apify.com/cleanpayload](https://apify.com/cleanpayload)
 - Contact: [contact@cleanpayload.com](mailto:contact@cleanpayload.com)
